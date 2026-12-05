@@ -5,4 +5,4 @@
 - 📫 How to reach me: message me on my social
 - 😄 Pronouns: he/him
   
-![AMD ROCm Certified Associate](rocm-associate.png)
+![AMD ROCm Certified Associate](amd-rocm-certified-associate.png
