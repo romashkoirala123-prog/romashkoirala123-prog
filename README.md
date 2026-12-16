@@ -18,5 +18,5 @@ I’m **Romash Koirala**, an ML & AI enthusiast focused on LLM post-training, de
 ---
 
 <p align="right">
-  <img src="amd-rocm-certified-associate.png" alt="AMD ROCm Certified Associate" width="25%">
+  <img src="amd-rocm-certified-associate.png" alt="AMD ROCm Certified Associate" width="15%">
 </p>
